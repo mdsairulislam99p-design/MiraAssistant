@@ -1,0 +1,12 @@
+MIRA ASSISTANT - অনলাইনে APK তৈরি
+
+১) Chrome-এ https://github.com খুলে অ্যাকাউন্টে Sign in করুন।
+২) + > New repository চাপুন। নাম দিন MiraAssistant, Create repository চাপুন।
+৩) Add file > Upload files দিয়ে ZIP Extract করা ফোল্ডারের ভেতরের সব ফাইল ও .github ফোল্ডার আপলোড করুন।
+   settings.gradle.kts যেন repository-এর মূল স্তরে থাকে।
+৪) Commit changes চাপুন।
+৫) Actions ট্যাব খুলুন। Build Mira Assistant APK workflow-তে Run workflow চাপুন (না দেখালে পেজ রিফ্রেশ করুন)।
+৬) build সফল হলে run খুলে Artifacts থেকে Mira-Assistant-debug-APK ডাউনলোড করুন।
+৭) ZIP খুলে app-debug.apk ইনস্টল করুন।
+
+এটি debug prototype। WhatsApp মেসেজ Send করার আগে ব্যবহারকারীকে Send চাপতে হবে। Always-on wake word এখনো নেই।
