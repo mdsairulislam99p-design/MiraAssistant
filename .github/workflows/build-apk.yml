@@ -2,9 +2,10 @@
 name: Build Mira Assistant APK
 
 on:
-  workflow_dispatch:
   push:
-    branches: [ main ]
+    branches:
+      - main
+  workflow_dispatch:
 
 jobs:
   build:
@@ -21,13 +22,12 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         with:
-          cmdline-tools-version: 11076708
+          cmdline-tools-version: 15859902
 
       - name: Install SDK packages
         run: |
-          yes | sdkmanager --licenses
           sdkmanager "platforms;android-35" "build-tools;35.0.0"
 
       - name: Extract Mira Assistant
@@ -48,3 +48,4 @@ jobs:
         with:
           name: Mira-Assistant-APK
           path: project/app/build/outputs/apk/debug/app-debug.apk
+
